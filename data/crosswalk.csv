@@ -1,0 +1,792 @@
+state,district,nfhs_idx,nfhs_type,nfhs_score,nfhs_name,cen_idx,cen_type,cen_score,cen_name,nfhs_dup,cen_dup
+andaman-&-nicobar-islands,nicobar,0.0,exact,1.0,Nicobar,637.0,fuzzy,0.93,Nicobars,False,False
+andaman-&-nicobar-islands,north and middle andaman,1.0,exact,1.0,North & Middle Andaman,638.0,exact,1.0,North  & Middle Andaman,False,False
+andaman-&-nicobar-islands,south andaman,2.0,exact,1.0,South Andaman,639.0,exact,1.0,South Andaman,False,False
+andhra-pradesh,alluri sitharama raju,,none,0.0,,,none,0.0,,False,False
+andhra-pradesh,anakapalli,,none,0.0,,,none,0.0,,False,False
+andhra-pradesh,ananthapuramu,3.0,alias,1.0,Anantapur,552.0,alias,1.0,Anantapur,False,False
+andhra-pradesh,annamayya,,none,0.0,,,none,0.0,,False,False
+andhra-pradesh,bapatla,,none,0.0,,,none,0.0,,False,False
+andhra-pradesh,chittoor,4.0,exact,1.0,Chittoor,553.0,exact,1.0,Chittoor,False,False
+andhra-pradesh,dr br ambedkar konaseema,,none,0.0,,,none,0.0,,False,False
+andhra-pradesh,east godavari,5.0,exact,1.0,East Godavari,544.0,exact,1.0,East Godavari,False,False
+andhra-pradesh,eluru,,none,0.0,,,none,0.0,,False,False
+andhra-pradesh,guntur,6.0,exact,1.0,Guntur,547.0,exact,1.0,Guntur,False,False
+andhra-pradesh,kakinada,,none,0.0,,,none,0.0,,False,False
+andhra-pradesh,krishna,7.0,exact,1.0,Krishna,546.0,exact,1.0,Krishna,False,False
+andhra-pradesh,kurnool,8.0,exact,1.0,Kurnool,551.0,exact,1.0,Kurnool,False,False
+andhra-pradesh,markapuram,,none,0.0,,,none,0.0,,False,False
+andhra-pradesh,nandyal,,none,0.0,,,none,0.0,,False,False
+andhra-pradesh,ntr,,none,0.0,,,none,0.0,,False,False
+andhra-pradesh,palnadu,,none,0.0,,,none,0.0,,False,False
+andhra-pradesh,parvathipuram manyam,,none,0.0,,,none,0.0,,False,False
+andhra-pradesh,polavaram,,none,0.0,,,none,0.0,,False,False
+andhra-pradesh,prakasam,9.0,exact,1.0,Prakasam,548.0,exact,1.0,Prakasam,False,False
+andhra-pradesh,sri potti sriramulu nellore,10.0,exact,1.0,Sri Potti Sriramulu Nellore,549.0,exact,1.0,Sri Potti Sriramulu Nellore,False,False
+andhra-pradesh,sri sathyasai,,none,0.0,,,none,0.0,,False,False
+andhra-pradesh,srikakulam,11.0,exact,1.0,Srikakulam,541.0,exact,1.0,Srikakulam,False,False
+andhra-pradesh,tirupati,,none,0.0,,,none,0.0,,False,False
+andhra-pradesh,visakhapatnam,12.0,exact,1.0,Visakhapatnam,543.0,exact,1.0,Visakhapatnam,False,False
+andhra-pradesh,vizianagaram,13.0,exact,1.0,Vizianagaram,542.0,exact,1.0,Vizianagaram,False,False
+andhra-pradesh,west godavari,14.0,exact,1.0,West Godavari,545.0,exact,1.0,West Godavari,False,False
+andhra-pradesh,ysr kadapa,15.0,alias,1.0,Y.S.R.,550.0,alias,1.0,Y.S.R.,False,False
+arunachal-pradesh,anjaw,16.0,exact,1.0,Anjaw,259.0,exact,1.0,Anjaw,False,False
+arunachal-pradesh,bichom,,none,0.0,,,none,0.0,,False,False
+arunachal-pradesh,changlang,17.0,exact,1.0,Changlang,252.0,exact,1.0,Changlang,False,False
+arunachal-pradesh,dibang valley,18.0,exact,1.0,Dibang Valley ,256.0,exact,1.0,Dibang Valley,False,False
+arunachal-pradesh,east kameng,19.0,exact,1.0,East Kameng ,246.0,exact,1.0,East Kameng,False,False
+arunachal-pradesh,east siang,20.0,exact,1.0,East Siang ,250.0,exact,1.0,East Siang,False,False
+arunachal-pradesh,itanagar capital complex,,none,0.0,,,none,0.0,,False,False
+arunachal-pradesh,kamle,,none,0.0,,,none,0.0,,False,False
+arunachal-pradesh,keyi panyor,,none,0.0,,,none,0.0,,False,False
+arunachal-pradesh,kra daadi,21.0,exact,1.0,Kra Daadi ,,none,0.0,,False,False
+arunachal-pradesh,kurung kumey,22.0,exact,1.0,Kurung Kumey ,255.0,exact,1.0,Kurung Kumey,False,False
+arunachal-pradesh,lepa rada,,none,0.0,,,none,0.0,,False,False
+arunachal-pradesh,lohit,23.0,exact,1.0,Lohit ,258.0,exact,1.0,Lohit,False,False
+arunachal-pradesh,longding,24.0,exact,1.0,Longding ,,none,0.0,,False,False
+arunachal-pradesh,lower dibang valley,26.0,exact,1.0,Lower Dibang Valley ,257.0,exact,1.0,Lower Dibang Valley,False,False
+arunachal-pradesh,lower siang,,none,0.0,,,none,0.0,,False,False
+arunachal-pradesh,lower subansiri,27.0,exact,1.0,Lower Subansiri ,254.0,exact,1.0,Lower Subansiri,False,False
+arunachal-pradesh,namsai,28.0,exact,1.0,Namsai ,,none,0.0,,False,False
+arunachal-pradesh,pakke kessang,,none,0.0,,,none,0.0,,False,False
+arunachal-pradesh,papum pare,29.0,exact,1.0,Papum Pare ,247.0,exact,1.0,Papum Pare,False,False
+arunachal-pradesh,shi yomi,,none,0.0,,,none,0.0,,False,False
+arunachal-pradesh,siang,30.0,exact,1.0,Siang ,,none,0.0,,False,False
+arunachal-pradesh,tawang,31.0,exact,1.0,Tawang ,244.0,exact,1.0,Tawang,False,False
+arunachal-pradesh,tirap,32.0,exact,1.0,Tirap ,253.0,exact,1.0,Tirap,False,False
+arunachal-pradesh,upper siang,33.0,exact,1.0,Upper Siang ,251.0,exact,1.0,Upper Siang,False,False
+arunachal-pradesh,upper subansiri,34.0,exact,1.0,Upper Subansiri ,248.0,exact,1.0,Upper Subansiri,False,False
+arunachal-pradesh,west kameng,35.0,exact,1.0,West Kameng ,245.0,exact,1.0,West Kameng,False,False
+arunachal-pradesh,west siang,36.0,exact,1.0,West Siang ,249.0,exact,1.0,West Siang,False,False
+assam,bajali,,none,0.0,,,none,0.0,,False,False
+assam,baksa,37.0,exact,1.0,Baksa,323.0,exact,1.0,Baksa,False,False
+assam,barpeta,38.0,exact,1.0,Barpeta,302.0,exact,1.0,Barpeta,False,False
+assam,biswanath,39.0,exact,1.0,Biswanath,,none,0.0,,False,False
+assam,bongaigaon,40.0,exact,1.0,Bongaigaon,318.0,exact,1.0,Bongaigaon,False,False
+assam,cachar,41.0,exact,1.0,Cachar,315.0,exact,1.0,Cachar,False,False
+assam,charaideo,42.0,exact,1.0,Charaideo,,none,0.0,,False,False
+assam,chirang,43.0,exact,1.0,Chirang,319.0,exact,1.0,Chirang,False,False
+assam,darrang,44.0,exact,1.0,Darrang,324.0,exact,1.0,Darrang,False,False
+assam,dhemaji,45.0,exact,1.0,Dhemaji,307.0,exact,1.0,Dhemaji,False,False
+assam,dhubri,46.0,exact,1.0,Dhubri,300.0,exact,1.0,Dhubri,False,False
+assam,dibrugarh,47.0,exact,1.0,Dibrugarh,309.0,exact,1.0,Dibrugarh,False,False
+assam,dima hasao,48.0,exact,1.0,Dima Hasao,314.0,exact,1.0,Dima Hasao,False,False
+assam,goalpara,49.0,exact,1.0,Goalpara,301.0,exact,1.0,Goalpara,False,False
+assam,golaghat,50.0,exact,1.0,Golaghat,312.0,exact,1.0,Golaghat,False,False
+assam,hailakandi,51.0,exact,1.0,Hailakandi,317.0,exact,1.0,Hailakandi,False,False
+assam,hojai,52.0,exact,1.0,Hojai,,none,0.0,,False,False
+assam,jorhat,53.0,exact,1.0,Jorhat,311.0,exact,1.0,Jorhat,False,False
+assam,kamrup,54.0,exact,1.0,Kamrup,320.0,exact,1.0,Kamrup,False,False
+assam,kamrup metropolitan,55.0,exact,1.0,Kamrup Metropolitan,321.0,exact,1.0,Kamrup Metropolitan,False,False
+assam,karbi anglong,56.0,exact,1.0,Karbi Anglong,313.0,exact,1.0,Karbi Anglong,False,True
+assam,kokrajhar,58.0,exact,1.0,Kokrajhar,299.0,exact,1.0,Kokrajhar,False,False
+assam,lakhimpur,59.0,exact,1.0,Lakhimpur,306.0,exact,1.0,Lakhimpur,False,False
+assam,majuli,60.0,exact,1.0,Majuli,,none,0.0,,False,False
+assam,morigaon,61.0,exact,1.0,Morigaon,303.0,exact,1.0,Morigaon,False,False
+assam,nagaon,62.0,exact,1.0,Nagaon,304.0,exact,1.0,Nagaon,False,False
+assam,nalbari,63.0,exact,1.0,Nalbari,322.0,exact,1.0,Nalbari,False,False
+assam,sivasagar,64.0,exact,1.0,Sivasagar,310.0,exact,1.0,Sivasagar,False,False
+assam,sonitpur,65.0,exact,1.0,Sonitpur,305.0,exact,1.0,Sonitpur,False,False
+assam,south salmara mankachar,66.0,fuzzy,0.95,South Salmara Mancachar,,none,0.0,,False,False
+assam,sribhumi,57.0,alias,1.0,Karimganj,316.0,alias,1.0,Karimganj,False,False
+assam,tamulpur,,none,0.0,,,none,0.0,,False,False
+assam,tinsukia,67.0,exact,1.0,Tinsukia,308.0,exact,1.0,Tinsukia,False,False
+assam,udalguri,68.0,exact,1.0,Udalguri,325.0,exact,1.0,Udalguri,False,False
+assam,west karbi anglong,69.0,exact,1.0,West Karbi Anglong,,none,0.86,,False,True
+bihar,araria,70.0,exact,1.0,Araria,208.0,exact,1.0,Araria,False,False
+bihar,arwal,71.0,exact,1.0,Arwal,239.0,exact,1.0,Arwal,False,False
+bihar,aurangabad,72.0,exact,1.0,Aurangabad,234.0,exact,1.0,Aurangabad,False,False
+bihar,banka,73.0,exact,1.0,Banka,224.0,exact,1.0,Banka,False,False
+bihar,begusarai,74.0,exact,1.0,Begusarai,221.0,exact,1.0,Begusarai,False,False
+bihar,bhagalpur,75.0,exact,1.0,Bhagalpur,223.0,exact,1.0,Bhagalpur,False,False
+bihar,bhojpur,76.0,exact,1.0,Bhojpur,230.0,exact,1.0,Bhojpur,False,False
+bihar,buxar,77.0,exact,1.0,Buxar,231.0,exact,1.0,Buxar,False,False
+bihar,darbhanga,78.0,exact,1.0,Darbhanga,214.0,exact,1.0,Darbhanga,False,False
+bihar,gaya,79.0,exact,1.0,Gaya,235.0,exact,1.0,Gaya,False,False
+bihar,gopalganj,80.0,exact,1.0,Gopalganj,216.0,exact,1.0,Gopalganj,False,False
+bihar,jamui,81.0,exact,1.0,Jamui,237.0,exact,1.0,Jamui,False,False
+bihar,jehanabad,82.0,exact,1.0,Jehanabad,238.0,exact,1.0,Jehanabad ,False,False
+bihar,kaimur,83.0,exact,1.0,Kaimur (Bhabua),232.0,exact,1.0,Kaimur (Bhabua),False,False
+bihar,katihar,84.0,exact,1.0,Katihar,211.0,exact,1.0,Katihar,False,False
+bihar,khagaria,85.0,exact,1.0,Khagaria,222.0,exact,1.0,Khagaria,False,False
+bihar,kishanganj,86.0,exact,1.0,Kishanganj,209.0,exact,1.0,Kishanganj,False,False
+bihar,lakhisarai,87.0,exact,1.0,Lakhisarai,226.0,exact,1.0,Lakhisarai,False,False
+bihar,madhepura,88.0,exact,1.0,Madhepura,212.0,exact,1.0,Madhepura,False,False
+bihar,madhubani,89.0,exact,1.0,Madhubani,206.0,exact,1.0,Madhubani,False,False
+bihar,munger,90.0,exact,1.0,Munger,225.0,exact,1.0,Munger,False,False
+bihar,muzaffarpur,91.0,exact,1.0,Muzaffarpur,215.0,exact,1.0,Muzaffarpur,False,False
+bihar,nalanda,92.0,exact,1.0,Nalanda,228.0,exact,1.0,Nalanda,False,False
+bihar,nawada,93.0,exact,1.0,Nawada,236.0,exact,1.0,Nawada,False,False
+bihar,pashchim champaran,94.0,exact,1.0,Pashchim Champaran,202.0,exact,1.0,Pashchim Champaran,False,False
+bihar,patna,95.0,exact,1.0,Patna,229.0,exact,1.0,Patna,False,False
+bihar,purbi champaran,96.0,fuzzy,0.93,Purba Champaran,203.0,fuzzy,0.93,Purba Champaran,False,False
+bihar,purnea,97.0,alias,1.0,Purnia,210.0,alias,1.0,Purnia,False,False
+bihar,rohtas,98.0,exact,1.0,Rohtas,233.0,exact,1.0,Rohtas,False,False
+bihar,saharsa,99.0,exact,1.0,Saharsa,213.0,exact,1.0,Saharsa,False,False
+bihar,samastipur,100.0,exact,1.0,Samastipur,220.0,exact,1.0,Samastipur,False,False
+bihar,saran,101.0,exact,1.0,Saran,218.0,exact,1.0,Saran,False,False
+bihar,sheikhpura,102.0,exact,1.0,Sheikhpura,227.0,exact,1.0,Sheikhpura,False,False
+bihar,sheohar,103.0,exact,1.0,Sheohar,204.0,exact,1.0,Sheohar,False,False
+bihar,sitamarhi,104.0,exact,1.0,Sitamarhi,205.0,exact,1.0,Sitamarhi,False,False
+bihar,siwan,105.0,exact,1.0,Siwan,217.0,exact,1.0,Siwan,False,False
+bihar,supaul,106.0,exact,1.0,Supaul,207.0,exact,1.0,Supaul,False,False
+bihar,vaishali,107.0,exact,1.0,Vaishali,219.0,exact,1.0,Vaishali,False,False
+chandigarh,chandigarh,108.0,exact,1.0,Chandigarh,54.0,exact,1.0,Chandigarh,False,False
+chhattisgarh,balod,110.0,exact,1.0,Balod,,none,0.0,,False,False
+chhattisgarh,balodabazar bhatapara,111.0,alias,1.0,Baloda Bazar ,,none,0.0,,False,False
+chhattisgarh,balrampur ramanujganj,112.0,alias,1.0,Balrampur ,,none,0.0,,False,False
+chhattisgarh,bastar,113.0,exact,1.0,Bastar,413.0,exact,1.0,Bastar,False,False
+chhattisgarh,bemetara,114.0,exact,1.0,Bemetara,,none,0.0,,False,False
+chhattisgarh,bijapur,115.0,exact,1.0,Bijapur,416.0,exact,1.0,Bijapur,False,False
+chhattisgarh,bilaspur,116.0,exact,1.0,Bilaspur,405.0,exact,1.0,Bilaspur,False,False
+chhattisgarh,dantewada,117.0,exact,1.0,Dantewada,415.0,alias,1.0,Dakshin Bastar Dantewada,False,False
+chhattisgarh,dhamtari,118.0,exact,1.0,Dhamtari,411.0,exact,1.0,Dhamtari ,False,False
+chhattisgarh,durg,119.0,exact,1.0,Durg,408.0,exact,1.0,Durg,False,False
+chhattisgarh,gariaband,120.0,fuzzy,0.95,Gariyaband,,none,0.0,,False,False
+chhattisgarh,gaurela pendra marwahi,,none,0.0,,,none,0.0,,False,False
+chhattisgarh,janjgir champa,121.0,exact,1.0,Janjgir - Champa ,404.0,exact,1.0,Janjgir - Champa,False,False
+chhattisgarh,jashpur,122.0,exact,1.0,Jashpur,401.0,exact,1.0,Jashpur ,False,False
+chhattisgarh,kabirdham,123.0,fuzzy,0.84,Kabeerdham,406.0,fuzzy,0.84,Kabeerdham,False,False
+chhattisgarh,khairagarh chhuikhadan gandai,,none,0.0,,,none,0.0,,False,False
+chhattisgarh,kondagaon,124.0,fuzzy,0.94,Kodagaon,,none,0.0,,False,False
+chhattisgarh,korba,125.0,exact,1.0,Korba,403.0,exact,1.0,Korba ,False,False
+chhattisgarh,korea,126.0,alias,1.0,Koriya,399.0,alias,1.0,Koriya,False,False
+chhattisgarh,mahasamund,127.0,exact,1.0,Mahasamund,410.0,exact,1.0,Mahasamund,False,False
+chhattisgarh,manendragarh chirmiri bharatpur,,none,0.0,,,none,0.0,,False,False
+chhattisgarh,mohla manpur ambagarh chouki,,none,0.0,,,none,0.0,,False,False
+chhattisgarh,mungeli,128.0,exact,1.0,Mungeli,,none,0.0,,False,False
+chhattisgarh,narayanpur,129.0,exact,1.0,Narayanpur,414.0,exact,1.0,Narayanpur,False,False
+chhattisgarh,north bastar kanker,136.0,alias,1.0,Uttar Bastar Kanker ,412.0,alias,1.0,Uttar Bastar Kanker,False,False
+chhattisgarh,raigarh,130.0,exact,1.0,Raigarh,402.0,exact,1.0,Raigarh,False,False
+chhattisgarh,raipur,131.0,exact,1.0,Raipur,409.0,exact,1.0,Raipur,False,False
+chhattisgarh,rajnandgaon,132.0,exact,1.0,Rajnandgaon,407.0,exact,1.0,Rajnandgaon,False,False
+chhattisgarh,sakti,,none,0.0,,,none,0.0,,False,False
+chhattisgarh,sarangarh bilaigarh,,none,0.0,,,none,0.0,,False,False
+chhattisgarh,sukma,133.0,exact,1.0,Sukma,,none,0.0,,False,False
+chhattisgarh,surajpur,134.0,exact,1.0,Surajpur,,none,0.0,,False,False
+chhattisgarh,surguja,135.0,exact,1.0,Surguja,400.0,exact,1.0,Surguja,False,False
+dadra-&-nagar-haveli-&-daman-&-diu,dadra and nagar haveli,137.0,exact,1.0,Dadra & Nagar Haveli,495.0,exact,1.0,Dadra & Nagar Haveli,False,False
+dadra-&-nagar-haveli-&-daman-&-diu,daman,138.0,exact,1.0,Daman,494.0,exact,1.0,Daman,False,False
+dadra-&-nagar-haveli-&-daman-&-diu,diu,139.0,exact,1.0,Diu,493.0,exact,1.0,Diu,False,False
+delhi,central,415.0,exact,1.0,Central,94.0,exact,1.0,Central,False,False
+delhi,central north,,none,0.0,,,none,0.0,,False,False
+delhi,east,416.0,exact,1.0,East,92.0,exact,1.0,East,False,False
+delhi,new delhi,417.0,exact,1.0,New Delhi,93.0,exact,1.0,New Delhi,False,False
+delhi,north,418.0,exact,1.0,North,90.0,exact,1.0,North,False,False
+delhi,north east,419.0,exact,1.0,North East,91.0,exact,1.0,North East,False,False
+delhi,north west,420.0,exact,1.0,North West,89.0,exact,1.0,North West,False,False
+delhi,old delhi,,none,0.0,,,none,0.0,,False,False
+delhi,outer north,,none,0.0,,,none,0.0,,False,False
+delhi,shahdara,421.0,exact,1.0,Shahdara,,none,0.0,,False,False
+delhi,south,422.0,exact,1.0,South,97.0,exact,1.0,South,False,False
+delhi,south east,423.0,exact,1.0,South East,,none,0.89,,False,True
+delhi,south west,424.0,exact,1.0,South West,96.0,exact,1.0,South West,False,True
+delhi,west,425.0,exact,1.0,West,95.0,exact,1.0,West,False,False
+goa,kushavati,,none,0.0,,,none,0.0,,False,False
+goa,north goa,140.0,exact,1.0,North Goa,584.0,exact,1.0,North Goa,False,False
+goa,south goa,141.0,exact,1.0,South Goa,585.0,exact,1.0,South Goa,False,False
+gujarat,ahmedabad,142.0,exact,1.0,Ahmedabad,473.0,fuzzy,0.89,Ahmadabad,False,False
+gujarat,amreli,143.0,exact,1.0,Amreli,479.0,exact,1.0,Amreli,False,False
+gujarat,anand,144.0,exact,1.0,Anand,481.0,exact,1.0,Anand  ,False,False
+gujarat,aravalli,145.0,fuzzy,0.93,Aravali,,none,0.0,,False,False
+gujarat,banaskantha,146.0,exact,1.0,Banaskantha,468.0,exact,1.0,Banas Kantha,False,False
+gujarat,bharuch,147.0,exact,1.0,Bharuch,487.0,exact,1.0,Bharuch,False,False
+gujarat,bhavnagar,148.0,exact,1.0,Bhavnagar,480.0,exact,1.0,Bhavnagar,False,False
+gujarat,botad,149.0,exact,1.0,Botad,,none,0.0,,False,False
+gujarat,chhotaudepur,150.0,fuzzy,0.88,Chhota Udaipur,,none,0.0,,False,False
+gujarat,dahod,151.0,exact,1.0,Dahod,484.0,alias,1.0,Dohad  ,False,False
+gujarat,dangs,172.0,alias,1.0,The Dangs,488.0,alias,1.0,The Dangs,False,False
+gujarat,devbhumi dwarka,152.0,exact,1.0,Devbhumi Dwarka,,none,0.0,,False,False
+gujarat,gandhinagar,153.0,exact,1.0,Gandhinagar,472.0,exact,1.0,Gandhinagar,False,False
+gujarat,gir somnath,154.0,exact,1.0,Gir Somnath,,none,0.0,,False,False
+gujarat,jamnagar,155.0,exact,1.0,Jamnagar,476.0,exact,1.0,Jamnagar,False,False
+gujarat,junagadh,156.0,exact,1.0,Junagadh,478.0,exact,1.0,Junagadh,False,False
+gujarat,kachchh,157.0,exact,1.0,Kachchh,467.0,exact,1.0,Kachchh,False,False
+gujarat,kheda,158.0,exact,1.0,Kheda,482.0,exact,1.0,Kheda,False,False
+gujarat,mahesana,159.0,exact,1.0,Mahesana,470.0,exact,1.0,Mahesana,False,False
+gujarat,mahisagar,160.0,exact,1.0,Mahisagar,,none,0.0,,False,False
+gujarat,morbi,161.0,exact,1.0,Morbi,,none,0.0,,False,False
+gujarat,narmada,162.0,exact,1.0,Narmada,486.0,exact,1.0,Narmada,False,False
+gujarat,navsari,163.0,exact,1.0,Navsari,489.0,exact,1.0,Navsari  ,False,False
+gujarat,panchmahals,164.0,fuzzy,0.95,Panchmahal,483.0,exact,1.0,Panch Mahals,False,False
+gujarat,patan,165.0,exact,1.0,Patan,469.0,exact,1.0,Patan  ,False,False
+gujarat,porbandar,166.0,exact,1.0,Porbandar,477.0,exact,1.0,Porbandar ,False,False
+gujarat,rajkot,167.0,exact,1.0,Rajkot,475.0,exact,1.0,Rajkot,False,False
+gujarat,sabarkantha,168.0,exact,1.0,Sabarkantha,471.0,exact,1.0,Sabar Kantha,False,False
+gujarat,surat,169.0,exact,1.0,Surat,491.0,exact,1.0,Surat,False,False
+gujarat,surendranagar,170.0,exact,1.0,Surendranagar,474.0,exact,1.0,Surendranagar,False,False
+gujarat,tapi,171.0,exact,1.0,Tapi,492.0,exact,1.0,Tapi,False,False
+gujarat,vadodara,173.0,exact,1.0,Vadodara,485.0,exact,1.0,Vadodara,False,False
+gujarat,valsad,174.0,exact,1.0,Valsad,490.0,exact,1.0,Valsad,False,False
+gujarat,vav tharad,,none,0.0,,,none,0.0,,False,False
+haryana,ambala,175.0,exact,1.0,Ambala,69.0,exact,1.0,Ambala,False,False
+haryana,bhiwani,176.0,exact,1.0,Bhiwani,80.0,exact,1.0,Bhiwani,False,False
+haryana,charkhi dadri,177.0,alias,1.0,Dadri,,none,0.0,,False,False
+haryana,faridabad,178.0,exact,1.0,Faridabad,87.0,exact,1.0,Faridabad,False,False
+haryana,fatehabad,179.0,exact,1.0,Fatehabad,77.0,exact,1.0,Fatehabad,False,False
+haryana,gurugram,180.0,alias,1.0,Gurgaon,85.0,alias,1.0,Gurgaon,False,False
+haryana,hansi,,none,0.0,,,none,0.0,,False,False
+haryana,hisar,181.0,exact,1.0,Hisar,79.0,exact,1.0,Hisar,False,False
+haryana,jhajjar,182.0,exact,1.0,Jhajjar,82.0,exact,1.0,Jhajjar,False,False
+haryana,jind,183.0,exact,1.0,Jind,76.0,exact,1.0,Jind,False,False
+haryana,kaithal,184.0,exact,1.0,Kaithal,72.0,exact,1.0,Kaithal,False,False
+haryana,karnal,185.0,exact,1.0,Karnal,73.0,exact,1.0,Karnal,False,False
+haryana,kurukshetra,186.0,exact,1.0,Kurukshetra,71.0,exact,1.0,Kurukshetra,False,False
+haryana,mahendragarh,187.0,exact,1.0,Mahendragarh,83.0,exact,1.0,Mahendragarh,False,False
+haryana,nuh,188.0,alias,1.0,Mewat,86.0,alias,1.0,Mewat ,False,False
+haryana,palwal,189.0,exact,1.0,Palwal,88.0,exact,1.0,Palwal ,False,False
+haryana,panchkula,190.0,exact,1.0,Panchkula,68.0,exact,1.0,Panchkula,False,False
+haryana,panipat,191.0,exact,1.0,Panipat,74.0,exact,1.0,Panipat,False,False
+haryana,rewari,192.0,exact,1.0,Rewari,84.0,exact,1.0,Rewari,False,False
+haryana,rohtak,193.0,exact,1.0,Rohtak,81.0,exact,1.0,Rohtak,False,False
+haryana,sirsa,194.0,exact,1.0,Sirsa,78.0,exact,1.0,Sirsa,False,False
+haryana,sonipat,195.0,exact,1.0,Sonipat,75.0,exact,1.0,Sonipat,False,False
+haryana,yamunanagar,196.0,exact,1.0,Yamunanagar,70.0,exact,1.0,Yamunanagar,False,False
+himachal-pradesh,bilaspur,197.0,exact,1.0,Bilaspur,29.0,exact,1.0,Bilaspur,False,False
+himachal-pradesh,chamba,198.0,exact,1.0,Chamba,22.0,exact,1.0,Chamba,False,False
+himachal-pradesh,hamirpur,199.0,exact,1.0,Hamirpur,27.0,exact,1.0,Hamirpur,False,False
+himachal-pradesh,kangra,200.0,exact,1.0,Kangra,23.0,exact,1.0,Kangra,False,False
+himachal-pradesh,kinnaur,201.0,exact,1.0,Kinnaur,33.0,exact,1.0,Kinnaur,False,False
+himachal-pradesh,kullu,202.0,exact,1.0,Kullu,25.0,exact,1.0,Kullu,False,False
+himachal-pradesh,lahaul and spiti,203.0,fuzzy,0.96,Lahul and Spiti,24.0,fuzzy,0.96,Lahul & Spiti,False,False
+himachal-pradesh,mandi,204.0,exact,1.0,Mandi,26.0,exact,1.0,Mandi,False,False
+himachal-pradesh,shimla,205.0,exact,1.0,Shimla,32.0,exact,1.0,Shimla,False,False
+himachal-pradesh,sirmaur,206.0,exact,1.0,Sirmaur,31.0,exact,1.0,Sirmaur,False,False
+himachal-pradesh,solan,207.0,exact,1.0,Solan,30.0,exact,1.0,Solan,False,False
+himachal-pradesh,una,208.0,exact,1.0,Una,28.0,exact,1.0,Una,False,False
+jammu-&-kashmir,anantnag,209.0,exact,1.0,Anantnag,13.0,exact,1.0,Anantnag,False,False
+jammu-&-kashmir,bandipore,211.0,exact,1.0,Bandipore,8.0,exact,1.0,Bandipore,False,False
+jammu-&-kashmir,baramulla,212.0,fuzzy,0.94,Baramula,7.0,fuzzy,0.94,Baramula,False,False
+jammu-&-kashmir,budgam,210.0,alias,1.0,Badgam,1.0,alias,1.0,Badgam,False,False
+jammu-&-kashmir,doda,214.0,exact,1.0,Doda,15.0,exact,1.0,Doda,False,False
+jammu-&-kashmir,ganderbal,215.0,exact,1.0,Ganderbal,10.0,exact,1.0,Ganderbal,False,False
+jammu-&-kashmir,jammu,216.0,exact,1.0,Jammu,20.0,exact,1.0,Jammu,False,False
+jammu-&-kashmir,kathua,217.0,exact,1.0,Kathua,6.0,exact,1.0,Kathua,False,False
+jammu-&-kashmir,kishtwar,218.0,exact,1.0,Kishtwar,17.0,exact,1.0,Kishtwar,False,False
+jammu-&-kashmir,kulgam,219.0,exact,1.0,Kulgam,14.0,exact,1.0,Kulgam,False,False
+jammu-&-kashmir,kupwara,220.0,exact,1.0,Kupwara,0.0,exact,1.0,Kupwara,False,False
+jammu-&-kashmir,mirpur,,none,0.0,,,none,0.0,,False,False
+jammu-&-kashmir,muzaffarabad,,none,0.0,,,none,0.0,,False,False
+jammu-&-kashmir,poonch,222.0,alias,1.0,Punch,4.0,alias,1.0,Punch,False,False
+jammu-&-kashmir,pulwama,221.0,exact,1.0,Pulwama,11.0,exact,1.0,Pulwama,False,False
+jammu-&-kashmir,rajouri,223.0,exact,1.0,Rajouri,5.0,exact,1.0,Rajouri,False,False
+jammu-&-kashmir,ramban,224.0,exact,1.0,Ramban,16.0,exact,1.0,Ramban,False,False
+jammu-&-kashmir,reasi,225.0,exact,1.0,Reasi,19.0,exact,1.0,Reasi,False,False
+jammu-&-kashmir,samba,226.0,exact,1.0,Samba,21.0,exact,1.0,Samba,False,False
+jammu-&-kashmir,shopian,227.0,alias,1.0,Shupiyan,12.0,alias,1.0,Shupiyan,False,False
+jammu-&-kashmir,srinagar,228.0,exact,1.0,Srinagar,9.0,exact,1.0,Srinagar,False,False
+jammu-&-kashmir,udhampur,229.0,exact,1.0,Udhampur,18.0,exact,1.0,Udhampur,False,False
+jharkhand,bokaro,230.0,exact,1.0,Bokaro,354.0,exact,1.0,Bokaro,False,False
+jharkhand,chatra,231.0,exact,1.0,Chatra,346.0,exact,1.0,Chatra,False,False
+jharkhand,deoghar,232.0,exact,1.0,Deoghar,349.0,exact,1.0,Deoghar,False,False
+jharkhand,dhanbad,233.0,exact,1.0,Dhanbad,353.0,exact,1.0,Dhanbad,False,False
+jharkhand,dumka,234.0,exact,1.0,Dumka,361.0,exact,1.0,Dumka,False,False
+jharkhand,east singhbhum,248.0,alias,1.0,Purbi Singhbhum,356.0,alias,1.0,Purbi Singhbhum,False,False
+jharkhand,garhwa,235.0,exact,1.0,Garhwa,345.0,exact,1.0,Garhwa ,False,False
+jharkhand,giridih,236.0,exact,1.0,Giridih,348.0,exact,1.0,Giridih,False,False
+jharkhand,godda,237.0,exact,1.0,Godda,350.0,exact,1.0,Godda,False,False
+jharkhand,gumla,238.0,exact,1.0,Gumla,365.0,exact,1.0,Gumla,False,False
+jharkhand,hazaribag,239.0,fuzzy,0.95,Hazaribagh,359.0,fuzzy,0.95,Hazaribagh,False,False
+jharkhand,jamtara,240.0,exact,1.0,Jamtara,362.0,exact,1.0,Jamtara,False,False
+jharkhand,khunti,241.0,exact,1.0,Khunti,364.0,exact,1.0,Khunti,False,False
+jharkhand,koderma,242.0,fuzzy,0.86,Kodarma,347.0,fuzzy,0.86,Kodarma,False,False
+jharkhand,latehar,243.0,exact,1.0,Latehar,358.0,exact,1.0,Latehar,False,False
+jharkhand,lohardaga,244.0,exact,1.0,Lohardaga,355.0,exact,1.0,Lohardaga,False,False
+jharkhand,pakur,245.0,exact,1.0,Pakur,352.0,exact,1.0,Pakur,False,False
+jharkhand,palamu,246.0,exact,1.0,Palamu,357.0,exact,1.0,Palamu,False,False
+jharkhand,ramgarh,249.0,exact,1.0,Ramgarh,360.0,exact,1.0,Ramgarh,False,False
+jharkhand,ranchi,250.0,exact,1.0,Ranchi,363.0,exact,1.0,Ranchi,False,False
+jharkhand,sahibganj,251.0,exact,1.0,Sahibganj,351.0,exact,1.0,Sahibganj,False,False
+jharkhand,seraikela kharsawan,,none,0.0,,368.0,fuzzy,0.94,Saraikela-Kharsawan,False,False
+jharkhand,simdega,252.0,exact,1.0,Simdega,366.0,exact,1.0,Simdega,False,False
+jharkhand,west singhbhum,247.0,alias,1.0,Pashchimi Singhbhum,367.0,alias,1.0,Pashchimi Singhbhum,False,False
+karnataka,bagalkote,253.0,fuzzy,0.94,Bagalkot,555.0,fuzzy,0.94,Bagalkot ,False,False
+karnataka,ballari,257.0,alias,1.0,Bellary,564.0,alias,1.0,Bellary,False,False
+karnataka,belagavi,256.0,alias,1.0,Belgaum,554.0,alias,1.0,Belgaum,False,False
+karnataka,bengaluru rural,255.0,alias,1.0,Bangalore Rural,582.0,alias,1.0,Bangalore Rural,False,False
+karnataka,bengaluru south,277.0,alias,1.0,Ramanagara,583.0,alias,1.0,Ramanagara,False,False
+karnataka,bengaluru urban,254.0,alias,1.0,Bangalore,571.0,alias,1.0,Bangalore,False,False
+karnataka,bidar,258.0,exact,1.0,Bidar,557.0,exact,1.0,Bidar,False,False
+karnataka,chamarajanagar,260.0,exact,1.0,Chamarajanagar,577.0,exact,1.0,Chamarajanagar,False,False
+karnataka,chikkaballapur,261.0,fuzzy,0.97,Chikkaballapura,581.0,fuzzy,0.97,Chikkaballapura,False,False
+karnataka,chikkamagaluru,262.0,alias,1.0,Chikmagalur,569.0,alias,1.0,Chikmagalur,False,False
+karnataka,chitradurga,263.0,exact,1.0,Chitradurga,565.0,exact,1.0,Chitradurga,False,False
+karnataka,dakshina kannada,264.0,exact,1.0,Dakshina Kannada,574.0,exact,1.0,Dakshina Kannada,False,False
+karnataka,davanagere,265.0,exact,1.0,Davanagere,566.0,exact,1.0,Davanagere,False,False
+karnataka,dharwad,266.0,exact,1.0,Dharwad,561.0,exact,1.0,Dharwad,False,False
+karnataka,gadag,267.0,exact,1.0,Gadag,560.0,exact,1.0,Gadag,False,False
+karnataka,hassan,269.0,exact,1.0,Hassan,573.0,exact,1.0,Hassan,False,False
+karnataka,haveri,270.0,exact,1.0,Haveri,563.0,exact,1.0,Haveri,False,False
+karnataka,kalaburagi,268.0,alias,1.0,Gulbarga,578.0,alias,1.0,Gulbarga,False,False
+karnataka,kodagu,271.0,exact,1.0,Kodagu,575.0,exact,1.0,Kodagu,False,False
+karnataka,kolar,272.0,exact,1.0,Kolar,580.0,exact,1.0,Kolar,False,False
+karnataka,koppal,273.0,exact,1.0,Koppal,559.0,exact,1.0,Koppal,False,False
+karnataka,mandya,274.0,exact,1.0,Mandya,572.0,exact,1.0,Mandya,False,False
+karnataka,mysuru,275.0,alias,1.0,Mysore,576.0,alias,1.0,Mysore,False,False
+karnataka,raichur,276.0,exact,1.0,Raichur,558.0,exact,1.0,Raichur,False,False
+karnataka,shivamogga,278.0,alias,1.0,Shimoga,567.0,alias,1.0,Shimoga,False,False
+karnataka,tumakuru,279.0,alias,1.0,Tumkur,570.0,alias,1.0,Tumkur,False,False
+karnataka,udupi,280.0,exact,1.0,Udupi,568.0,exact,1.0,Udupi,False,False
+karnataka,uttara kannada,281.0,exact,1.0,Uttara Kannada,562.0,exact,1.0,Uttara Kannada,False,False
+karnataka,vijayanagara,,none,0.0,,,none,0.0,,False,False
+karnataka,vijayapura,259.0,alias,1.0,Bijapur,556.0,alias,1.0,Bijapur,False,False
+karnataka,yadgiri,282.0,fuzzy,0.92,Yadgir,579.0,fuzzy,0.92,Yadgir,False,False
+kerala,alappuzha,283.0,exact,1.0,Alappuzha,597.0,exact,1.0,Alappuzha,False,False
+kerala,ernakulam,284.0,exact,1.0,Ernakulam,594.0,exact,1.0,Ernakulam,False,False
+kerala,idukki,285.0,exact,1.0,Idukki,595.0,exact,1.0,Idukki ,False,False
+kerala,kannur,286.0,exact,1.0,Kannur,588.0,exact,1.0,Kannur,False,False
+kerala,kasargod,287.0,fuzzy,0.94,Kasaragod,587.0,fuzzy,0.94,Kasaragod,False,False
+kerala,kollam,288.0,exact,1.0,Kollam,599.0,exact,1.0,Kollam,False,False
+kerala,kottayam,289.0,exact,1.0,Kottayam,596.0,exact,1.0,Kottayam,False,False
+kerala,kozhikode,290.0,exact,1.0,Kozhikode,590.0,exact,1.0,Kozhikode,False,False
+kerala,malappuram,291.0,exact,1.0,Malappuram,591.0,exact,1.0,Malappuram,False,False
+kerala,palakkad,292.0,exact,1.0,Palakkad,592.0,exact,1.0,Palakkad,False,False
+kerala,pathanamthitta,293.0,exact,1.0,Pathanamthitta,598.0,exact,1.0,Pathanamthitta,False,False
+kerala,thiruvananthapuram,294.0,exact,1.0,Thiruvananthapuram,600.0,exact,1.0,Thiruvananthapuram,False,False
+kerala,thrissur,295.0,exact,1.0,Thrissur,593.0,exact,1.0,Thrissur,False,False
+kerala,wayanad,296.0,exact,1.0,Wayanad,589.0,exact,1.0,Wayanad,False,False
+ladakh,kargil,297.0,exact,1.0,Kargil,3.0,exact,1.0,Kargil,False,False
+ladakh,leh ladakh,298.0,alias,1.0,Leh (Ladakh),2.0,alias,1.0,Leh(Ladakh),False,False
+lakshadweep,lakshadweep,299.0,exact,1.0,Lakshadweep,586.0,exact,1.0,Lakshadweep,False,False
+madhya-pradesh,agar malwa,300.0,exact,1.0,Agar Malwa,,none,0.0,,False,False
+madhya-pradesh,alirajpur,301.0,exact,1.0,Alirajpur,464.0,exact,1.0,Alirajpur,False,False
+madhya-pradesh,anuppur,302.0,exact,1.0,Anuppur,460.0,exact,1.0,Anuppur,False,False
+madhya-pradesh,ashoknagar,303.0,exact,1.0,Ashoknagar,458.0,exact,1.0,Ashoknagar,False,False
+madhya-pradesh,balaghat,304.0,exact,1.0,Balaghat,456.0,exact,1.0,Balaghat,False,False
+madhya-pradesh,barwani,305.0,exact,1.0,Barwani,440.0,exact,1.0,Barwani ,False,False
+madhya-pradesh,betul,306.0,exact,1.0,Betul,446.0,exact,1.0,Betul,False,False
+madhya-pradesh,bhind,307.0,exact,1.0,Bhind,419.0,exact,1.0,Bhind,False,False
+madhya-pradesh,bhopal,308.0,exact,1.0,Bhopal,443.0,exact,1.0,Bhopal,False,False
+madhya-pradesh,burhanpur,309.0,exact,1.0,Burhanpur,466.0,exact,1.0,Burhanpur,False,False
+madhya-pradesh,chhatarpur,310.0,exact,1.0,Chhatarpur,424.0,exact,1.0,Chhatarpur,False,False
+madhya-pradesh,chhindwara,311.0,exact,1.0,Chhindwara,454.0,exact,1.0,Chhindwara,False,False
+madhya-pradesh,damoh,312.0,exact,1.0,Damoh,427.0,exact,1.0,Damoh,False,False
+madhya-pradesh,datia,313.0,exact,1.0,Datia,421.0,exact,1.0,Datia,False,False
+madhya-pradesh,dewas,314.0,exact,1.0,Dewas,436.0,exact,1.0,Dewas,False,False
+madhya-pradesh,dhar,315.0,exact,1.0,Dhar,437.0,exact,1.0,Dhar,False,False
+madhya-pradesh,dindori,316.0,exact,1.0,Dindori,452.0,exact,1.0,Dindori ,False,False
+madhya-pradesh,guna,317.0,exact,1.0,Guna,457.0,exact,1.0,Guna,False,False
+madhya-pradesh,gwalior,318.0,exact,1.0,Gwalior,420.0,exact,1.0,Gwalior,False,False
+madhya-pradesh,harda,319.0,exact,1.0,Harda,447.0,exact,1.0,Harda ,False,False
+madhya-pradesh,indore,321.0,exact,1.0,Indore,438.0,exact,1.0,Indore,False,False
+madhya-pradesh,jabalpur,322.0,exact,1.0,Jabalpur,450.0,exact,1.0,Jabalpur,False,False
+madhya-pradesh,jhabua,323.0,exact,1.0,Jhabua,463.0,exact,1.0,Jhabua,False,False
+madhya-pradesh,katni,324.0,exact,1.0,Katni,449.0,exact,1.0,Katni ,False,False
+madhya-pradesh,khandwa,325.0,exact,1.0,Khandwa (East Nimar),465.0,exact,1.0,Khandwa (East Nimar),False,False
+madhya-pradesh,khargone,326.0,exact,1.0,Khargone (West Nimar),439.0,exact,1.0,Khargone (West Nimar),False,False
+madhya-pradesh,maihar,,none,0.0,,,none,0.0,,False,False
+madhya-pradesh,mandla,327.0,exact,1.0,Mandla,453.0,exact,1.0,Mandla,False,False
+madhya-pradesh,mandsaur,328.0,exact,1.0,Mandsaur,432.0,exact,1.0,Mandsaur,False,False
+madhya-pradesh,mauganj,,none,0.0,,,none,0.0,,False,False
+madhya-pradesh,morena,329.0,exact,1.0,Morena,418.0,exact,1.0,Morena,False,False
+madhya-pradesh,narmadapuram,320.0,alias,1.0,Hoshangabad,448.0,alias,1.0,Hoshangabad,False,False
+madhya-pradesh,narsinghpur,330.0,alias,1.0,Narsimhapur,451.0,alias,1.0,Narsimhapur,False,False
+madhya-pradesh,neemuch,331.0,exact,1.0,Neemuch,431.0,exact,1.0,Neemuch ,False,False
+madhya-pradesh,niwari,,none,0.0,,,none,0.0,,False,False
+madhya-pradesh,pandhurna,,none,0.0,,,none,0.0,,False,False
+madhya-pradesh,panna,332.0,exact,1.0,Panna,425.0,exact,1.0,Panna,False,False
+madhya-pradesh,raisen,333.0,exact,1.0,Raisen,445.0,exact,1.0,Raisen,False,False
+madhya-pradesh,rajgarh,334.0,exact,1.0,Rajgarh,441.0,exact,1.0,Rajgarh,False,False
+madhya-pradesh,ratlam,335.0,exact,1.0,Ratlam,433.0,exact,1.0,Ratlam,False,False
+madhya-pradesh,rewa,336.0,exact,1.0,Rewa,429.0,exact,1.0,Rewa,False,False
+madhya-pradesh,sagar,337.0,exact,1.0,Sagar,426.0,exact,1.0,Sagar,False,False
+madhya-pradesh,satna,338.0,exact,1.0,Satna,428.0,exact,1.0,Satna,False,False
+madhya-pradesh,sehore,339.0,exact,1.0,Sehore,444.0,exact,1.0,Sehore,False,False
+madhya-pradesh,seoni,340.0,exact,1.0,Seoni,455.0,exact,1.0,Seoni,False,False
+madhya-pradesh,shahdol,341.0,exact,1.0,Shahdol,459.0,exact,1.0,Shahdol,False,False
+madhya-pradesh,shajapur,342.0,exact,1.0,Shajapur,435.0,exact,1.0,Shajapur,False,False
+madhya-pradesh,sheopur,343.0,exact,1.0,Sheopur,417.0,exact,1.0,Sheopur ,False,False
+madhya-pradesh,shivpuri,344.0,exact,1.0,Shivpuri,422.0,exact,1.0,Shivpuri,False,False
+madhya-pradesh,sidhi,345.0,exact,1.0,Sidhi,461.0,exact,1.0,Sidhi,False,False
+madhya-pradesh,singrauli,346.0,exact,1.0,Singrauli,462.0,exact,1.0,Singrauli,False,False
+madhya-pradesh,tikamgarh,347.0,exact,1.0,Tikamgarh,423.0,exact,1.0,Tikamgarh,False,False
+madhya-pradesh,ujjain,348.0,exact,1.0,Ujjain,434.0,exact,1.0,Ujjain,False,False
+madhya-pradesh,umaria,349.0,exact,1.0,Umaria,430.0,exact,1.0,Umaria,False,False
+madhya-pradesh,vidisha,350.0,exact,1.0,Vidisha,442.0,exact,1.0,Vidisha,False,False
+maharashtra,ahilyanagar,,none,0.0,,521.0,alias,1.0,Ahmadnagar,False,False
+maharashtra,akola,352.0,exact,1.0,Akola,500.0,exact,1.0,Akola,False,False
+maharashtra,amravati,353.0,exact,1.0,Amravati,502.0,exact,1.0,Amravati,False,False
+maharashtra,beed,356.0,alias,1.0,Bid,522.0,alias,1.0,Bid,False,False
+maharashtra,bhandara,355.0,exact,1.0,Bhandara,505.0,exact,1.0,Bhandara,False,False
+maharashtra,buldhana,357.0,alias,1.0,Buldana,499.0,alias,1.0,Buldana,False,False
+maharashtra,chandrapur,358.0,exact,1.0,Chandrapur,508.0,exact,1.0,Chandrapur,False,False
+maharashtra,chhatrapati sambhaji nagar,354.0,alias,1.0,Aurangabad,514.0,alias,1.0,Aurangabad,False,False
+maharashtra,dharashiv,373.0,alias,1.0,Osmanabad,524.0,alias,1.0,Osmanabad,False,False
+maharashtra,dhule,359.0,exact,1.0,Dhule,497.0,exact,1.0,Dhule,False,False
+maharashtra,gadchiroli,360.0,exact,1.0,Gadchiroli,507.0,exact,1.0,Gadchiroli,False,False
+maharashtra,gondia,361.0,fuzzy,0.92,Gondiya,506.0,fuzzy,0.92,Gondiya,False,False
+maharashtra,hingoli,362.0,exact,1.0,Hingoli,511.0,exact,1.0,Hingoli,False,False
+maharashtra,jalgaon,363.0,exact,1.0,Jalgaon,498.0,exact,1.0,Jalgaon,False,False
+maharashtra,jalna,364.0,exact,1.0,Jalna,513.0,exact,1.0,Jalna,False,False
+maharashtra,kolhapur,365.0,exact,1.0,Kolhapur,529.0,exact,1.0,Kolhapur,False,False
+maharashtra,latur,366.0,exact,1.0,Latur,523.0,exact,1.0,Latur,False,False
+maharashtra,mumbai,367.0,exact,1.0,Mumbai,518.0,exact,1.0,Mumbai,False,False
+maharashtra,mumbai suburban,368.0,exact,1.0,Mumbai Suburban,517.0,exact,1.0,Mumbai Suburban,False,False
+maharashtra,nagpur,369.0,exact,1.0,Nagpur,504.0,exact,1.0,Nagpur,False,False
+maharashtra,nanded,370.0,exact,1.0,Nanded,510.0,exact,1.0,Nanded,False,False
+maharashtra,nandurbar,371.0,exact,1.0,Nandurbar,496.0,exact,1.0,Nandurbar,False,False
+maharashtra,nashik,372.0,exact,1.0,Nashik,515.0,exact,1.0,Nashik,False,False
+maharashtra,palghar,374.0,exact,1.0,Palghar,,none,0.0,,False,False
+maharashtra,parbhani,375.0,exact,1.0,Parbhani,512.0,exact,1.0,Parbhani,False,False
+maharashtra,pune,376.0,exact,1.0,Pune,520.0,exact,1.0,Pune,False,False
+maharashtra,raigad,377.0,alias,1.0,Raigarh,519.0,alias,1.0,Raigarh,False,False
+maharashtra,ratnagiri,378.0,exact,1.0,Ratnagiri,527.0,exact,1.0,Ratnagiri,False,False
+maharashtra,sangli,379.0,exact,1.0,Sangli,530.0,exact,1.0,Sangli,False,False
+maharashtra,satara,380.0,exact,1.0,Satara,526.0,exact,1.0,Satara,False,False
+maharashtra,sindhudurg,381.0,exact,1.0,Sindhudurg,528.0,exact,1.0,Sindhudurg,False,False
+maharashtra,solapur,382.0,exact,1.0,Solapur,525.0,exact,1.0,Solapur,False,False
+maharashtra,thane,383.0,exact,1.0,Thane,516.0,exact,1.0,Thane,False,False
+maharashtra,wardha,384.0,exact,1.0,Wardha,503.0,exact,1.0,Wardha,False,False
+maharashtra,washim,385.0,exact,1.0,Washim,501.0,exact,1.0,Washim,False,False
+maharashtra,yavatmal,386.0,exact,1.0,Yavatmal,509.0,exact,1.0,Yavatmal,False,False
+manipur,bishnupur,387.0,exact,1.0,Bishnupur,274.0,exact,1.0,Bishnupur,False,False
+manipur,chandel,388.0,exact,1.0,Chandel,279.0,exact,1.0,Chandel,False,False
+manipur,churachandpur,389.0,exact,1.0,Churachandpur,273.0,exact,1.0,Churachandpur,False,False
+manipur,imphal east,390.0,exact,1.0,Imphal East,277.0,exact,1.0,Imphal East,False,False
+manipur,imphal west,391.0,exact,1.0,Imphal West,276.0,exact,1.0,Imphal West,False,False
+manipur,jiribam,,none,0.0,,,none,0.0,,False,False
+manipur,kakching,,none,0.0,,,none,0.0,,False,False
+manipur,kamjong,,none,0.0,,,none,0.0,,False,False
+manipur,kangpokpi,,none,0.0,,,none,0.0,,False,False
+manipur,noney,,none,0.0,,,none,0.0,,False,False
+manipur,pherzawl,,none,0.0,,,none,0.0,,False,False
+manipur,senapati,392.0,exact,1.0,Senapati,271.0,exact,1.0,Senapati,False,False
+manipur,tamenglong,393.0,exact,1.0,Tamenglong,272.0,exact,1.0,Tamenglong ,False,False
+manipur,tengnoupal,,none,0.0,,,none,0.0,,False,False
+manipur,thoubal,394.0,exact,1.0,Thoubal,275.0,exact,1.0,Thoubal,False,False
+manipur,ukhrul,395.0,exact,1.0,Ukhrul,278.0,exact,1.0,Ukhrul,False,False
+meghalaya,east garo hills,396.0,exact,1.0,East Garo Hills,293.0,exact,1.0,East Garo Hills,False,False
+meghalaya,east jaintia hills,397.0,exact,1.0,East Jaintia Hills,,none,0.86,,False,True
+meghalaya,east khasi hills,398.0,exact,1.0,East Khasi Hills,297.0,exact,1.0,East Khasi Hills,False,False
+meghalaya,eastern west khasi hills,,none,0.0,,,none,0.0,,False,False
+meghalaya,north garo hills,399.0,exact,1.0,North Garo Hills,,none,0.86,,False,True
+meghalaya,ri bhoi,400.0,exact,1.0,Ribhoi,296.0,exact,1.0,Ribhoi,False,False
+meghalaya,south garo hills,401.0,exact,1.0,South Garo Hills,294.0,exact,1.0,South Garo Hills,False,True
+meghalaya,south west garo hills,402.0,exact,1.0,South West Garo Hills,,none,0.88,,False,True
+meghalaya,south west khasi hills,403.0,exact,1.0,South West Khasi Hills,,none,0.85,,False,True
+meghalaya,west garo hills,404.0,exact,1.0,West Garo Hills,292.0,exact,1.0,West Garo Hills,False,False
+meghalaya,west jaintia hills,405.0,exact,1.0,West Jaintia Hills,,none,0.86,,False,True
+meghalaya,west khasi hills,406.0,exact,1.0,West Khasi Hills,295.0,exact,1.0,West Khasi Hills,False,True
+mizoram,aizawl,407.0,exact,1.0,Aizawl,282.0,exact,1.0,Aizawl,False,False
+mizoram,champhai,408.0,exact,1.0,Champhai,283.0,exact,1.0,Champhai,False,False
+mizoram,hnahthial,,none,0.0,,,none,0.0,,False,False
+mizoram,khawzawl,,none,0.0,,,none,0.0,,False,False
+mizoram,kolasib,409.0,exact,1.0,Kolasib,281.0,exact,1.0,Kolasib,False,False
+mizoram,lawngtlai,410.0,exact,1.0,Lawngtlai,286.0,exact,1.0,Lawngtlai,False,False
+mizoram,lunglei,411.0,exact,1.0,Lunglei,285.0,exact,1.0,Lunglei,False,False
+mizoram,mamit,412.0,exact,1.0,Mamit,280.0,exact,1.0,Mamit,False,False
+mizoram,saitual,,none,0.0,,,none,0.0,,False,False
+mizoram,serchhip,414.0,exact,1.0,Serchhip,284.0,exact,1.0,Serchhip,False,False
+mizoram,siaha,413.0,alias,1.0,Saiha,287.0,alias,1.0,Saiha,False,False
+nagaland,chumoukedima,,none,0.0,,,none,0.0,,False,False
+nagaland,dimapur,426.0,exact,1.0,Dimapur,264.0,exact,1.0,Dimapur ,False,False
+nagaland,kiphire,427.0,exact,1.0,Kiphire,268.0,exact,1.0,Kiphire,False,False
+nagaland,kohima,428.0,exact,1.0,Kohima,269.0,exact,1.0,Kohima,False,False
+nagaland,longleng,429.0,exact,1.0,Longleng,267.0,exact,1.0,Longleng,False,False
+nagaland,meluri,,none,0.0,,,none,0.0,,False,False
+nagaland,mokokchung,430.0,exact,1.0,Mokokchung,261.0,exact,1.0,Mokokchung,False,False
+nagaland,mon,431.0,exact,1.0,Mon,260.0,exact,1.0,Mon,False,False
+nagaland,niuland,,none,0.0,,,none,0.0,,False,False
+nagaland,noklak,,none,0.0,,,none,0.0,,False,False
+nagaland,peren,432.0,exact,1.0,Peren,270.0,exact,1.0,Peren,False,False
+nagaland,phek,433.0,exact,1.0,Phek,265.0,exact,1.0,Phek,False,False
+nagaland,shamator,,none,0.0,,,none,0.0,,False,False
+nagaland,tseminyu,,none,0.0,,,none,0.0,,False,False
+nagaland,tuensang,434.0,exact,1.0,Tuensang,266.0,exact,1.0,Tuensang,False,False
+nagaland,wokha,435.0,exact,1.0,Wokha,263.0,exact,1.0,Wokha,False,False
+nagaland,zunheboto,436.0,exact,1.0,Zunheboto,262.0,exact,1.0,Zunheboto,False,False
+odisha,angul,437.0,fuzzy,0.91,Anugul,383.0,fuzzy,0.91,Anugul  ,False,False
+odisha,balangir,438.0,exact,1.0,Balangir,392.0,exact,1.0,Balangir,False,False
+odisha,balasore,439.0,alias,1.0,Baleshwar,376.0,alias,1.0,Baleshwar,False,False
+odisha,bargarh,440.0,exact,1.0,Bargarh,369.0,exact,1.0,Bargarh,False,False
+odisha,bhadrak,442.0,exact,1.0,Bhadrak,377.0,exact,1.0,Bhadrak,False,False
+odisha,boudh,441.0,alias,1.0,Baudh,390.0,alias,1.0,Baudh,False,False
+odisha,cuttack,443.0,exact,1.0,Cuttack,380.0,exact,1.0,Cuttack,False,False
+odisha,deogarh,444.0,alias,1.0,Debagarh,372.0,alias,1.0,Debagarh,False,False
+odisha,dhenkanal,445.0,exact,1.0,Dhenkanal,382.0,exact,1.0,Dhenkanal,False,False
+odisha,gajapati,446.0,exact,1.0,Gajapati,388.0,exact,1.0,Gajapati,False,False
+odisha,ganjam,447.0,exact,1.0,Ganjam,387.0,exact,1.0,Ganjam,False,False
+odisha,jagatsinghpur,448.0,fuzzy,0.96,Jagatsinghapur,379.0,fuzzy,0.96,Jagatsinghapur ,False,False
+odisha,jajpur,449.0,alias,1.0,Jajapur,381.0,alias,1.0,Jajapur  ,False,False
+odisha,jharsuguda,450.0,exact,1.0,Jharsuguda,370.0,exact,1.0,Jharsuguda,False,False
+odisha,kalahandi,451.0,exact,1.0,Kalahandi,394.0,exact,1.0,Kalahandi,False,False
+odisha,kandhamal,452.0,exact,1.0,Kandhamal,389.0,exact,1.0,Kandhamal,False,False
+odisha,kendrapara,453.0,exact,1.0,Kendrapara,378.0,exact,1.0,Kendrapara ,False,False
+odisha,kendujhar,454.0,exact,1.0,Kendujhar,374.0,exact,1.0,Kendujhar,False,False
+odisha,khordha,455.0,exact,1.0,Khordha,385.0,exact,1.0,Khordha ,False,False
+odisha,koraput,456.0,exact,1.0,Koraput,397.0,exact,1.0,Koraput,False,False
+odisha,malkangiri,457.0,exact,1.0,Malkangiri,398.0,exact,1.0,Malkangiri  ,False,False
+odisha,mayurbhanj,458.0,exact,1.0,Mayurbhanj,375.0,exact,1.0,Mayurbhanj,False,False
+odisha,nabarangpur,459.0,alias,1.0,Nabarangapur,396.0,alias,1.0,Nabarangapur ,False,False
+odisha,nayagarh,460.0,exact,1.0,Nayagarh,384.0,exact,1.0,Nayagarh  ,False,False
+odisha,nuapada,461.0,exact,1.0,Nuapada,393.0,exact,1.0,Nuapada,False,False
+odisha,puri,462.0,exact,1.0,Puri,386.0,exact,1.0,Puri,False,False
+odisha,rayagada,463.0,exact,1.0,Rayagada,395.0,exact,1.0,Rayagada  ,False,False
+odisha,sambalpur,464.0,exact,1.0,Sambalpur,371.0,exact,1.0,Sambalpur,False,False
+odisha,subarnapur,465.0,exact,1.0,Subarnapur,391.0,exact,1.0,Subarnapur,False,False
+odisha,sundargarh,466.0,exact,1.0,Sundargarh,373.0,exact,1.0,Sundargarh,False,False
+puducherry,karaikal,467.0,exact,1.0,Karaikal ,636.0,exact,1.0,Karaikal,False,False
+puducherry,mahe,468.0,exact,1.0,Mahe ,635.0,exact,1.0,Mahe,False,False
+puducherry,puducherry,469.0,exact,1.0,Puducherry,634.0,exact,1.0,Puducherry,False,False
+puducherry,yanam,470.0,exact,1.0,Yanam ,633.0,exact,1.0,Yanam,False,False
+punjab,amritsar,471.0,exact,1.0,Amritsar,48.0,exact,1.0,Amritsar ,False,False
+punjab,barnala,472.0,exact,1.0,Barnala,53.0,exact,1.0,Barnala,False,False
+punjab,bathinda,473.0,exact,1.0,Bathinda,45.0,exact,1.0,Bathinda,False,False
+punjab,faridkot,474.0,exact,1.0,Faridkot,44.0,exact,1.0,Faridkot,False,False
+punjab,fatehgarh sahib,475.0,exact,1.0,Fatehgarh Sahib,39.0,exact,1.0,Fatehgarh Sahib,False,False
+punjab,fazilka,476.0,exact,1.0,Fazilka,,none,0.0,,False,False
+punjab,ferozepur,477.0,alias,1.0,Firozpur,42.0,alias,1.0,Firozpur,False,False
+punjab,gurdaspur,478.0,fuzzy,0.95,Gurudaspur,34.0,exact,1.0,Gurdaspur,False,False
+punjab,hoshiarpur,479.0,exact,1.0,Hoshiarpur,37.0,exact,1.0,Hoshiarpur,False,False
+punjab,jalandhar,480.0,exact,1.0,Jalandhar,36.0,exact,1.0,Jalandhar,False,False
+punjab,kapurthala,481.0,exact,1.0,Kapurthala,35.0,exact,1.0,Kapurthala ,False,False
+punjab,ludhiana,482.0,exact,1.0,Ludhiana,40.0,exact,1.0,Ludhiana,False,False
+punjab,malerkotla,,none,0.0,,,none,0.0,,False,False
+punjab,mansa,483.0,exact,1.0,Mansa,46.0,exact,1.0,Mansa,False,False
+punjab,moga,484.0,exact,1.0,Moga,41.0,exact,1.0,Moga,False,False
+punjab,pathankot,486.0,exact,1.0,Pathankot,,none,0.0,,False,False
+punjab,patiala,487.0,exact,1.0,Patiala,47.0,exact,1.0,Patiala,False,False
+punjab,rupnagar,488.0,exact,1.0,Rupnagar,50.0,exact,1.0,Rupnagar,False,False
+punjab,sangrur,490.0,exact,1.0,Sangrur,52.0,exact,1.0,Sangrur,False,False
+punjab,sas nagar,489.0,alias,1.0,Sahibzada Ajit Singh Nagar,51.0,alias,1.0,Sahibzada Ajit Singh Nagar,False,False
+punjab,shaheed bhagat singh nagar,491.0,fuzzy,0.93,Shahid Bhagat Singh Nagar,38.0,fuzzy,0.93,Shahid Bhagat Singh Nagar ,False,False
+punjab,sri muktsar sahib,485.0,alias,1.0,Muktsar,43.0,alias,1.0,Muktsar,False,False
+punjab,tarn taran,492.0,exact,1.0,Tarn Taran,49.0,exact,1.0,Tarn Taran,False,False
+rajasthan,ajmer,493.0,exact,1.0,Ajmer,118.0,exact,1.0,Ajmer,False,False
+rajasthan,alwar,494.0,exact,1.0,Alwar,103.0,exact,1.0,Alwar,False,False
+rajasthan,balotra,,none,0.0,,,none,0.0,,False,False
+rajasthan,banswara,495.0,exact,1.0,Banswara,124.0,exact,1.0,Banswara,False,False
+rajasthan,baran,496.0,exact,1.0,Baran,127.0,exact,1.0,Baran,False,False
+rajasthan,barmer,497.0,exact,1.0,Barmer,114.0,exact,1.0,Barmer,False,False
+rajasthan,beawar,,none,0.0,,,none,0.0,,False,False
+rajasthan,bharatpur,498.0,exact,1.0,Bharatpur,104.0,exact,1.0,Bharatpur,False,False
+rajasthan,bhilwara,499.0,exact,1.0,Bhilwara,121.0,exact,1.0,Bhilwara,False,False
+rajasthan,bikaner,500.0,exact,1.0,Bikaner,100.0,exact,1.0,Bikaner,False,False
+rajasthan,bundi,501.0,exact,1.0,Bundi,120.0,exact,1.0,Bundi,False,False
+rajasthan,chittorgarh,502.0,fuzzy,0.87,Chittaurgarh,125.0,fuzzy,0.87,Chittaurgarh,False,False
+rajasthan,churu,503.0,exact,1.0,Churu,101.0,exact,1.0,Churu,False,False
+rajasthan,dausa,504.0,exact,1.0,Dausa,108.0,exact,1.0,Dausa,False,False
+rajasthan,deedwana kuchaman,,none,0.0,,,none,0.0,,False,False
+rajasthan,deeg,,none,0.0,,,none,0.0,,False,False
+rajasthan,dholpur,505.0,alias,1.0,Dhaulpur,105.0,alias,1.0,Dhaulpur,False,False
+rajasthan,dungarpur,506.0,exact,1.0,Dungarpur,123.0,exact,1.0,Dungarpur,False,False
+rajasthan,hanumangarh,508.0,exact,1.0,Hanumangarh,99.0,exact,1.0,Hanumangarh,False,False
+rajasthan,jaipur,509.0,exact,1.0,Jaipur,109.0,exact,1.0,Jaipur,False,False
+rajasthan,jaisalmer,510.0,exact,1.0,Jaisalmer,113.0,exact,1.0,Jaisalmer,False,False
+rajasthan,jalore,511.0,fuzzy,0.91,Jalor,115.0,fuzzy,0.91,Jalor,False,False
+rajasthan,jhalawar,512.0,exact,1.0,Jhalawar,128.0,exact,1.0,Jhalawar,False,False
+rajasthan,jhunjhunu,513.0,exact,1.0,Jhunjhunu,102.0,fuzzy,0.95,Jhunjhunun,False,False
+rajasthan,jodhpur,514.0,exact,1.0,Jodhpur,112.0,exact,1.0,Jodhpur,False,False
+rajasthan,karauli,515.0,exact,1.0,Karauli,106.0,exact,1.0,Karauli,False,False
+rajasthan,khairthal tijara,,none,0.0,,,none,0.0,,False,False
+rajasthan,kota,516.0,exact,1.0,Kota,126.0,exact,1.0,Kota,False,False
+rajasthan,kotputli behror,,none,0.0,,,none,0.0,,False,False
+rajasthan,nagaur,517.0,exact,1.0,Nagaur,111.0,exact,1.0,Nagaur,False,False
+rajasthan,pali,518.0,exact,1.0,Pali,117.0,exact,1.0,Pali,False,False
+rajasthan,phalodi,,none,0.0,,,none,0.0,,False,False
+rajasthan,pratapgarh,519.0,exact,1.0,Pratapgarh,130.0,exact,1.0,Pratapgarh,False,False
+rajasthan,rajsamand,520.0,exact,1.0,Rajsamand,122.0,exact,1.0,Rajsamand,False,False
+rajasthan,salumber,,none,0.0,,,none,0.0,,False,False
+rajasthan,sawai madhopur,521.0,exact,1.0,Sawai Madhopur,107.0,exact,1.0,Sawai Madhopur,False,False
+rajasthan,sikar,522.0,exact,1.0,Sikar,110.0,exact,1.0,Sikar,False,False
+rajasthan,sirohi,523.0,exact,1.0,Sirohi,116.0,exact,1.0,Sirohi,False,False
+rajasthan,sri ganganagar,507.0,fuzzy,0.87,Ganganagar,98.0,fuzzy,0.87,Ganganagar ,False,False
+rajasthan,tonk,524.0,exact,1.0,Tonk,119.0,exact,1.0,Tonk,False,False
+rajasthan,udaipur,525.0,exact,1.0,Udaipur,129.0,exact,1.0,Udaipur,False,False
+sikkim,gangtok,526.0,alias,1.0,East District,243.0,alias,1.0,East District,False,False
+sikkim,gyalshing,529.0,alias,1.0,West District,241.0,alias,1.0,West District,False,False
+sikkim,mangan,527.0,alias,1.0,North District,240.0,alias,1.0,North  District,False,False
+sikkim,namchi,528.0,alias,1.0,South District,242.0,alias,1.0,South District,False,False
+sikkim,pakyong,,none,0.0,,,none,0.0,,False,False
+sikkim,soreng,,none,0.0,,,none,0.0,,False,False
+tamil-nadu,ariyalur,530.0,exact,1.0,Ariyalur,615.0,exact,1.0,Ariyalur  ,False,False
+tamil-nadu,chengalpattu,,none,0.0,,,none,0.0,,False,False
+tamil-nadu,chennai,531.0,exact,1.0,Chennai,602.0,exact,1.0,Chennai,False,False
+tamil-nadu,coimbatore,532.0,exact,1.0,Coimbatore,631.0,exact,1.0,Coimbatore,False,False
+tamil-nadu,cuddalore,533.0,exact,1.0,Cuddalore,616.0,exact,1.0,Cuddalore,False,False
+tamil-nadu,dharmapuri,534.0,exact,1.0,Dharmapuri,629.0,exact,1.0,Dharmapuri,False,False
+tamil-nadu,dindigul,535.0,exact,1.0,Dindigul,611.0,exact,1.0,Dindigul,False,False
+tamil-nadu,erode,536.0,exact,1.0,Erode,609.0,exact,1.0,Erode,False,False
+tamil-nadu,kallakurichi,,none,0.0,,,none,0.0,,False,False
+tamil-nadu,kancheepuram,537.0,exact,1.0,Kancheepuram,603.0,exact,1.0,Kancheepuram,False,False
+tamil-nadu,kanniyakumari,538.0,exact,1.0,Kanniyakumari,628.0,exact,1.0,Kanniyakumari,False,False
+tamil-nadu,karur,539.0,exact,1.0,Karur,612.0,exact,1.0,Karur ,False,False
+tamil-nadu,krishnagiri,540.0,exact,1.0,Krishnagiri,630.0,exact,1.0,Krishnagiri,False,False
+tamil-nadu,madurai,541.0,exact,1.0,Madurai,622.0,exact,1.0,Madurai,False,False
+tamil-nadu,mayiladuthurai,,none,0.0,,,none,0.0,,False,False
+tamil-nadu,nagapattinam,542.0,exact,1.0,Nagapattinam,617.0,exact,1.0,Nagapattinam  ,False,False
+tamil-nadu,namakkal,543.0,exact,1.0,Namakkal,608.0,exact,1.0,Namakkal   ,False,False
+tamil-nadu,perambalur,544.0,exact,1.0,Perambalur,614.0,exact,1.0,Perambalur  ,False,False
+tamil-nadu,pudukkottai,545.0,exact,1.0,Pudukkottai,620.0,exact,1.0,Pudukkottai,False,False
+tamil-nadu,ramanathapuram,546.0,exact,1.0,Ramanathapuram,625.0,exact,1.0,Ramanathapuram,False,False
+tamil-nadu,ranipet,,none,0.0,,,none,0.0,,False,False
+tamil-nadu,salem,547.0,exact,1.0,Salem,607.0,exact,1.0,Salem,False,False
+tamil-nadu,sivaganga,548.0,exact,1.0,Sivaganga,621.0,exact,1.0,Sivaganga,False,False
+tamil-nadu,tenkasi,,none,0.0,,,none,0.0,,False,False
+tamil-nadu,thanjavur,549.0,exact,1.0,Thanjavur,619.0,exact,1.0,Thanjavur,False,False
+tamil-nadu,the nilgiris,550.0,exact,1.0,The Nilgiris,610.0,exact,1.0,The Nilgiris,False,False
+tamil-nadu,theni,551.0,exact,1.0,Theni ,623.0,exact,1.0,Theni  ,False,False
+tamil-nadu,thoothukudi,554.0,fuzzy,0.96,Thoothukkudi,626.0,fuzzy,0.96,Thoothukkudi,False,False
+tamil-nadu,tiruchirappalli,555.0,exact,1.0,Tiruchirappalli,613.0,exact,1.0,Tiruchirappalli,False,False
+tamil-nadu,tirunelveli,556.0,exact,1.0,Tirunelveli,627.0,exact,1.0,Tirunelveli ,False,False
+tamil-nadu,tirupathur,,none,0.0,,,none,0.0,,False,False
+tamil-nadu,tiruppur,557.0,exact,1.0,Tiruppur,632.0,exact,1.0,Tiruppur,False,False
+tamil-nadu,tiruvallur,552.0,fuzzy,0.95,Thiruvallur,601.0,fuzzy,0.95,Thiruvallur,False,False
+tamil-nadu,tiruvannamalai,558.0,exact,1.0,Tiruvannamalai,605.0,exact,1.0,Tiruvannamalai,False,False
+tamil-nadu,tiruvarur,553.0,fuzzy,0.95,Thiruvarur,618.0,fuzzy,0.95,Thiruvarur,False,False
+tamil-nadu,vellore,559.0,exact,1.0,Vellore,604.0,exact,1.0,Vellore,False,False
+tamil-nadu,viluppuram,560.0,exact,1.0,Viluppuram,606.0,exact,1.0,Viluppuram,False,False
+tamil-nadu,virudhunagar,561.0,exact,1.0,Virudhunagar,624.0,exact,1.0,Virudhunagar,False,False
+telangana,adilabad,562.0,exact,1.0,Adilabad,531.0,exact,1.0,Adilabad,False,False
+telangana,bhadradri kothagudem,563.0,exact,1.0,Bhadradri Kothagudem,,none,0.0,,False,False
+telangana,hanumakonda,591.0,alias,1.0,Warangal Urban,,none,0.0,,False,False
+telangana,hyderabad,564.0,exact,1.0,Hyderabad,535.0,exact,1.0,Hyderabad,False,False
+telangana,jagtial,565.0,fuzzy,0.93,Jagitial,,none,0.0,,False,False
+telangana,jangaon,566.0,fuzzy,0.86,Jangoan,,none,0.0,,False,False
+telangana,jayashankar bhupalpally,567.0,fuzzy,0.98,Jayashankar Bhupalapally,,none,0.0,,False,False
+telangana,jogulamba gadwal,568.0,exact,1.0,Jogulamba Gadwal,,none,0.0,,False,False
+telangana,kamareddy,569.0,exact,1.0,Kamareddy,,none,0.0,,False,False
+telangana,karimnagar,570.0,exact,1.0,Karimnagar,533.0,exact,1.0,Karimnagar,False,False
+telangana,khammam,571.0,exact,1.0,Khammam,540.0,exact,1.0,Khammam,False,False
+telangana,kumuram bheem asifabad,572.0,fuzzy,0.9,Komaram Bheem Asifabad,,none,0.0,,False,False
+telangana,mahabubabad,573.0,exact,1.0,Mahabubabad,,none,0.0,,False,False
+telangana,mahabubnagar,574.0,exact,1.0,Mahabubnagar,537.0,fuzzy,0.96,Mahbubnagar,False,False
+telangana,mancherial,575.0,exact,1.0,Mancherial,,none,0.0,,False,False
+telangana,medak,576.0,exact,1.0,Medak,534.0,exact,1.0,Medak,False,False
+telangana,medchal malkajgiri,577.0,exact,1.0,MedchalMalkajgiri,,none,0.0,,False,False
+telangana,mulugu,,none,0.0,,,none,0.0,,False,False
+telangana,nagarkurnool,578.0,exact,1.0,Nagarkurnool,,none,0.0,,False,False
+telangana,nalgonda,579.0,exact,1.0,Nalgonda,538.0,exact,1.0,Nalgonda,False,False
+telangana,narayanpet,,none,0.0,,,none,0.0,,False,False
+telangana,nirmal,580.0,exact,1.0,Nirmal,,none,0.0,,False,False
+telangana,nizamabad,581.0,exact,1.0,Nizamabad,532.0,exact,1.0,Nizamabad,False,False
+telangana,peddapalli,582.0,exact,1.0,Peddapalli,,none,0.0,,False,False
+telangana,rajanna sircilla,583.0,exact,1.0,Rajanna Sircilla,,none,0.0,,False,False
+telangana,rangareddy,584.0,exact,1.0,Ranga Reddy,536.0,exact,1.0,Rangareddy,False,True
+telangana,sangareddy,585.0,exact,1.0,Sangareddy,,none,0.9,,False,True
+telangana,siddipet,586.0,exact,1.0,Siddipet,,none,0.0,,False,False
+telangana,suryapet,587.0,exact,1.0,Suryapet,,none,0.0,,False,False
+telangana,vikarabad,588.0,exact,1.0,Vikarabad,,none,0.0,,False,False
+telangana,wanaparthy,589.0,exact,1.0,Wanaparthy,,none,0.0,,False,False
+telangana,warangal,590.0,alias,1.0,Warangal Rural,539.0,exact,1.0,Warangal,False,False
+telangana,yadadri bhuvanagiri,592.0,exact,1.0,Yadadri Bhuvanagiri,,none,0.0,,False,False
+tripura,dhalai,593.0,exact,1.0,Dhalai,290.0,exact,1.0,Dhalai,False,False
+tripura,gomati,594.0,exact,1.0,Gomati,,none,0.0,,False,False
+tripura,khowai,595.0,exact,1.0,Khowai,,none,0.0,,False,False
+tripura,north tripura,596.0,exact,1.0,North Tripura,291.0,exact,1.0,North Tripura,False,False
+tripura,sepahijala,597.0,exact,1.0,Sepahijala,,none,0.0,,False,False
+tripura,south tripura,598.0,exact,1.0,South Tripura,289.0,exact,1.0,South Tripura ,False,False
+tripura,unakoti,599.0,exact,1.0,Unakoti,,none,0.0,,False,False
+tripura,west tripura,600.0,exact,1.0,West Tripura,288.0,exact,1.0,West Tripura ,False,False
+uttar-pradesh,agra,601.0,exact,1.0,Agra,145.0,exact,1.0,Agra,False,False
+uttar-pradesh,aligarh,602.0,exact,1.0,Aligarh,142.0,exact,1.0,Aligarh,False,False
+uttar-pradesh,ambedkar nagar,603.0,exact,1.0,Ambedkar Nagar,177.0,exact,1.0,Ambedkar Nagar,False,False
+uttar-pradesh,amethi,604.0,exact,1.0,Amethi,,none,0.0,,False,False
+uttar-pradesh,amroha,638.0,alias,1.0,Jyotiba Phule Nagar,136.0,alias,1.0,Jyotiba Phule Nagar,False,False
+uttar-pradesh,auraiya,605.0,exact,1.0,Auraiya,161.0,exact,1.0,Auraiya,False,False
+uttar-pradesh,ayodhya,623.0,alias,1.0,Faizabad,176.0,alias,1.0,Faizabad,False,False
+uttar-pradesh,azamgarh,606.0,exact,1.0,Azamgarh,190.0,exact,1.0,Azamgarh,False,False
+uttar-pradesh,bagpat,607.0,fuzzy,0.92,Baghpat,138.0,fuzzy,0.92,Baghpat,False,False
+uttar-pradesh,bahraich,608.0,exact,1.0,Bahraich,179.0,exact,1.0,Bahraich,False,False
+uttar-pradesh,ballia,609.0,exact,1.0,Ballia,192.0,exact,1.0,Ballia,False,False
+uttar-pradesh,balrampur,610.0,exact,1.0,Balrampur,181.0,exact,1.0,Balrampur,False,False
+uttar-pradesh,banda,611.0,exact,1.0,Banda,169.0,exact,1.0,Banda,False,False
+uttar-pradesh,barabanki,612.0,exact,1.0,Bara Banki,175.0,exact,1.0,Bara Banki,False,False
+uttar-pradesh,bareilly,613.0,exact,1.0,Bareilly,149.0,exact,1.0,Bareilly,False,False
+uttar-pradesh,basti,614.0,exact,1.0,Basti,184.0,exact,1.0,Basti,False,False
+uttar-pradesh,bhadohi,,none,0.0,,,none,0.0,,False,False
+uttar-pradesh,bijnor,615.0,exact,1.0,Bijnor,133.0,exact,1.0,Bijnor,False,False
+uttar-pradesh,budaun,616.0,exact,1.0,Budaun,148.0,exact,1.0,Budaun,False,False
+uttar-pradesh,bulandshahr,617.0,exact,1.0,Bulandshahr,141.0,exact,1.0,Bulandshahr ,False,False
+uttar-pradesh,chandauli,618.0,exact,1.0,Chandauli,195.0,exact,1.0,Chandauli,False,False
+uttar-pradesh,chitrakoot,619.0,exact,1.0,Chitrakoot,170.0,exact,1.0,Chitrakoot,False,False
+uttar-pradesh,deoria,620.0,exact,1.0,Deoria,189.0,exact,1.0,Deoria,False,False
+uttar-pradesh,etah,621.0,exact,1.0,Etah,200.0,exact,1.0,Etah,False,False
+uttar-pradesh,etawah,622.0,exact,1.0,Etawah,160.0,exact,1.0,Etawah,False,False
+uttar-pradesh,farrukhabad,624.0,exact,1.0,Farrukhabad,158.0,exact,1.0,Farrukhabad,False,False
+uttar-pradesh,fatehpur,625.0,exact,1.0,Fatehpur,171.0,exact,1.0,Fatehpur,False,False
+uttar-pradesh,firozabad,626.0,exact,1.0,Firozabad,146.0,exact,1.0,Firozabad,False,False
+uttar-pradesh,gautambuddha nagar,627.0,exact,1.0,Gautam Buddha Nagar,140.0,exact,1.0,Gautam Buddha Nagar,False,False
+uttar-pradesh,ghaziabad,628.0,exact,1.0,Ghaziabad,139.0,exact,1.0,Ghaziabad,False,False
+uttar-pradesh,ghazipur,629.0,exact,1.0,Ghazipur,194.0,exact,1.0,Ghazipur,False,False
+uttar-pradesh,gonda,630.0,exact,1.0,Gonda,182.0,exact,1.0,Gonda,False,False
+uttar-pradesh,gorakhpur,631.0,exact,1.0,Gorakhpur,187.0,exact,1.0,Gorakhpur,False,False
+uttar-pradesh,hamirpur,632.0,exact,1.0,Hamirpur,167.0,exact,1.0,Hamirpur,False,False
+uttar-pradesh,hapur,633.0,exact,1.0,Hapur,,none,0.0,,False,False
+uttar-pradesh,hardoi,634.0,exact,1.0,Hardoi,154.0,exact,1.0,Hardoi,False,False
+uttar-pradesh,hathras,648.0,alias,1.0,Mahamaya Nagar,143.0,alias,1.0,Mahamaya Nagar,False,False
+uttar-pradesh,jalaun,635.0,exact,1.0,Jalaun,164.0,exact,1.0,Jalaun ,False,False
+uttar-pradesh,jaunpur,636.0,exact,1.0,Jaunpur,193.0,exact,1.0,Jaunpur,False,False
+uttar-pradesh,jhansi,637.0,exact,1.0,Jhansi,165.0,exact,1.0,Jhansi,False,False
+uttar-pradesh,kannauj,639.0,exact,1.0,Kannauj,159.0,exact,1.0,Kannauj,False,False
+uttar-pradesh,kanpur dehat,640.0,exact,1.0,Kanpur Dehat,162.0,exact,1.0,Kanpur Dehat,False,False
+uttar-pradesh,kanpur nagar,641.0,exact,1.0,Kanpur Nagar,163.0,exact,1.0,Kanpur Nagar,False,False
+uttar-pradesh,kasganj,642.0,alias,1.0,Kanshiram Nagar,201.0,alias,1.0,Kanshiram Nagar,False,False
+uttar-pradesh,kaushambi,643.0,exact,1.0,Kaushambi,173.0,exact,1.0,Kaushambi,False,False
+uttar-pradesh,kushinagar,645.0,exact,1.0,Kushinagar,188.0,exact,1.0,Kushinagar,False,False
+uttar-pradesh,lakhimpur kheri,644.0,alias,1.0,Kheri,152.0,alias,1.0,Kheri,False,False
+uttar-pradesh,lalitpur,646.0,exact,1.0,Lalitpur,166.0,exact,1.0,Lalitpur,False,False
+uttar-pradesh,lucknow,647.0,exact,1.0,Lucknow,156.0,exact,1.0,Lucknow,False,False
+uttar-pradesh,maharajganj,650.0,fuzzy,0.95,Mahrajganj,186.0,fuzzy,0.95,Mahrajganj,False,False
+uttar-pradesh,mahoba,649.0,exact,1.0,Mahoba,168.0,exact,1.0,Mahoba,False,False
+uttar-pradesh,mainpuri,651.0,exact,1.0,Mainpuri,147.0,exact,1.0,Mainpuri,False,False
+uttar-pradesh,mathura,652.0,exact,1.0,Mathura,144.0,exact,1.0,Mathura,False,False
+uttar-pradesh,mau,653.0,exact,1.0,Mau,191.0,exact,1.0,Mau,False,False
+uttar-pradesh,meerut,654.0,exact,1.0,Meerut,137.0,exact,1.0,Meerut,False,False
+uttar-pradesh,mirzapur,655.0,exact,1.0,Mirzapur,198.0,exact,1.0,Mirzapur,False,False
+uttar-pradesh,moradabad,656.0,exact,1.0,Moradabad,134.0,exact,1.0,Moradabad,False,False
+uttar-pradesh,muzaffarnagar,657.0,exact,1.0,Muzaffarnagar,132.0,exact,1.0,Muzaffarnagar,False,False
+uttar-pradesh,pilibhit,658.0,exact,1.0,Pilibhit,150.0,exact,1.0,Pilibhit,False,False
+uttar-pradesh,pratapgarh,659.0,exact,1.0,Pratapgarh,172.0,exact,1.0,Pratapgarh,False,False
+uttar-pradesh,prayagraj,660.0,exact,1.0,Prayagraj,174.0,alias,1.0,Allahabad ,False,False
+uttar-pradesh,raebareli,661.0,exact,1.0,Rae Bareli,157.0,exact,1.0,Rae Bareli,False,False
+uttar-pradesh,rampur,662.0,exact,1.0,Rampur,135.0,exact,1.0,Rampur,False,False
+uttar-pradesh,saharanpur,663.0,exact,1.0,Saharanpur,131.0,exact,1.0,Saharanpur,False,False
+uttar-pradesh,sambhal,664.0,exact,1.0,Sambhal,,none,0.0,,False,False
+uttar-pradesh,sant kabir nagar,665.0,exact,1.0,Sant Kabir Nagar,185.0,exact,1.0,Sant Kabir Nagar,False,False
+uttar-pradesh,shahjahanpur,667.0,exact,1.0,Shahjahanpur,151.0,exact,1.0,Shahjahanpur,False,False
+uttar-pradesh,shamli,668.0,exact,1.0,Shamli,,none,0.0,,False,False
+uttar-pradesh,shravasti,669.0,fuzzy,0.89,Shrawasti,180.0,fuzzy,0.89,Shrawasti,False,False
+uttar-pradesh,siddharthnagar,670.0,exact,1.0,Siddharthnagar,183.0,exact,1.0,Siddharthnagar,False,False
+uttar-pradesh,sitapur,671.0,exact,1.0,Sitapur,153.0,exact,1.0,Sitapur,False,False
+uttar-pradesh,sonbhadra,672.0,exact,1.0,Sonbhadra,199.0,exact,1.0,Sonbhadra,False,False
+uttar-pradesh,sultanpur,673.0,exact,1.0,Sultanpur,178.0,exact,1.0,Sultanpur,False,False
+uttar-pradesh,unnao,674.0,exact,1.0,Unnao,155.0,exact,1.0,Unnao,False,False
+uttar-pradesh,varanasi,675.0,exact,1.0,Varanasi,196.0,exact,1.0,Varanasi,False,False
+uttarakhand,almora,676.0,exact,1.0,Almora,63.0,exact,1.0,"Almora
+",False,False
+uttarakhand,bageshwar,677.0,exact,1.0,Bageshwar,62.0,exact,1.0,Bageshwar,False,False
+uttarakhand,chamoli,678.0,exact,1.0,Chamoli,56.0,exact,1.0,Chamoli,False,False
+uttarakhand,champawat,679.0,exact,1.0,Champawat,64.0,exact,1.0,Champawat,False,False
+uttarakhand,dehradun,680.0,exact,1.0,Dehradun,59.0,exact,1.0,Dehradun,False,False
+uttarakhand,haridwar,681.0,exact,1.0,Haridwar,67.0,fuzzy,0.93,Hardwar,False,False
+uttarakhand,nainital,682.0,exact,1.0,Nainital,65.0,exact,1.0,Nainital,False,False
+uttarakhand,pauri garhwal,683.0,exact,1.0,Pauri Garhwal ,60.0,alias,1.0,Garhwal,False,False
+uttarakhand,pithoragarh,684.0,exact,1.0,Pithoragarh,61.0,exact,1.0,Pithoragarh,False,False
+uttarakhand,rudraprayag,685.0,exact,1.0,Rudraprayag ,57.0,exact,1.0,Rudraprayag,False,False
+uttarakhand,tehri garhwal,686.0,exact,1.0,Tehri Garhwal,58.0,exact,1.0,Tehri Garhwal,False,False
+uttarakhand,udham singh nagar,687.0,exact,1.0,Udham Singh Nagar,66.0,exact,1.0,Udham Singh Nagar,False,False
+uttarakhand,uttarkashi,688.0,exact,1.0,Uttarkashi,55.0,exact,1.0,Uttarkashi,False,False
+west-bengal,alipurduar,,none,0.0,,,none,0.0,,False,False
+west-bengal,bankura,689.0,exact,1.0,Bankura,338.0,exact,1.0,Bankura ,False,False
+west-bengal,birbhum,690.0,exact,1.0,Birbhum,333.0,exact,1.0,Birbhum,False,False
+west-bengal,cooch behar,696.0,alias,1.0,Koch Bihar,328.0,alias,1.0,Koch Bihar ,False,False
+west-bengal,dakshin dinajpur,691.0,exact,1.0,Dakshin Dinajpur,330.0,exact,1.0,Dakshin Dinajpur,False,False
+west-bengal,darjeeling,692.0,exact,1.0,Darjeeling,326.0,fuzzy,0.84,Darjiling ,False,False
+west-bengal,hooghly,694.0,alias,1.0,Hugli,337.0,alias,1.0,Hugli ,False,False
+west-bengal,howrah,693.0,alias,1.0,Haora,340.0,alias,1.0,Haora ,False,False
+west-bengal,jalpaiguri,695.0,exact,1.0,Jalpaiguri,327.0,exact,1.0,Jalpaiguri ,False,False
+west-bengal,jhargram,,none,0.0,,,none,0.0,,False,False
+west-bengal,kalimpong,,none,0.0,,,none,0.0,,False,False
+west-bengal,kolkata,697.0,exact,1.0,Kolkata,341.0,exact,1.0,Kolkata,False,False
+west-bengal,malda,698.0,fuzzy,0.91,Maldah,331.0,fuzzy,0.91,Maldah ,False,False
+west-bengal,murshidabad,699.0,exact,1.0,Murshidabad,332.0,exact,1.0,Murshidabad ,False,False
+west-bengal,nadia,700.0,exact,1.0,Nadia,335.0,exact,1.0,Nadia ,False,False
+west-bengal,north twenty four parganas,701.0,exact,1.0,North Twenty Four Parganas,336.0,exact,1.0,North Twenty Four Parganas,False,False
+west-bengal,paschim bardhaman,702.0,fuzzy,0.97,Paschim Barddhaman,,none,0.0,,False,False
+west-bengal,paschim medinipur,703.0,exact,1.0,Paschim Medinipur,343.0,exact,1.0,Paschim Medinipur,False,False
+west-bengal,purba bardhaman,704.0,fuzzy,0.97,Purba Barddhaman,334.0,alias,1.0,Barddhaman ,False,False
+west-bengal,purba medinipur,705.0,exact,1.0,Purba Medinipur,344.0,exact,1.0,Purba Medinipur,False,False
+west-bengal,purulia,706.0,fuzzy,0.93,Puruliya,339.0,fuzzy,0.93,Puruliya,False,False
+west-bengal,south twenty four parganas,707.0,exact,1.0,South Twenty Four Parganas,342.0,exact,1.0,South Twenty Four Parganas,False,False
+west-bengal,uttar dinajpur,708.0,exact,1.0,Uttar Dinajpur,329.0,exact,1.0,Uttar Dinajpur,False,False
